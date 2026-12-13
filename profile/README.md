@@ -21,7 +21,7 @@ and security platforms through open and industry-standard protocols.
 
 Official STRATAON integration resources include:
 
-- SNMP MIBs
+- [SNMP MIBs and firmware requirements](https://github.com/strataon/strataon-mibs#snmpv3) for SNMPv2c or SNMPv3 (`authPriv`)
 - Zabbix templates
 - PRTG integration resources
 - REST APIs
