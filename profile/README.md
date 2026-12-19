@@ -27,7 +27,6 @@ Official STRATAON integration resources include:
 - REST APIs
 - MQTT
 - Webhooks
-- Modbus TCP/RTU
 - OpenAPI specifications and integration examples
 
 Public integration resources will be available through the repositories in this organization.
