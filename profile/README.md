@@ -31,6 +31,15 @@ Official STRATAON integration resources include:
 
 Public integration resources will be available through the repositories in this organization.
 
+## Network Security
+
+All Ethernet-enabled STRATAON products support IEEE 802.1X
+network access authentication, including:
+
+- EAP-MD5
+- PEAP/MSCHAPv2 with server certificate validation
+- Custom CA certificate import for enterprise network integration
+
 ## Technology Integrations
 
 STRATAON solutions are designed to integrate with monitoring, automation and
